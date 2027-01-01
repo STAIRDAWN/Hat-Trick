@@ -1,0 +1,13 @@
+{
+  "itemGroup.htrick": "Example Mod Tab",
+  "block.htrick.example_block": "Example Block",
+  "item.htrick.example_item": "Example Item",
+
+  "htrick.configuration.title": "Hat Trick Configs",
+  "htrick.configuration.section.htrick.common.toml": "Hat Trick Configs",
+  "htrick.configuration.section.htrick.common.toml.title": "Hat Trick Configs",
+  "htrick.configuration.items": "Item List",
+  "htrick.configuration.logDirtBlock": "Log Dirt Block",
+  "htrick.configuration.magicNumberIntroduction": "Magic Number Text",
+  "htrick.configuration.magicNumber": "Magic Number"
+}
